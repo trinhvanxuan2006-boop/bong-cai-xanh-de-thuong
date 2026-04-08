@@ -1,0 +1,193 @@
+	<!DOCTYPE html>
+	<html>
+	<head>
+		<title></title>
+		<style type="text/css">
+			body{
+				width: 80%;
+				margin: 0 auto;
+				background-color: white;
+				font-family: arial, serif;
+			}
+			*{
+				box-sizing: border-box;
+			}
+			.top{
+				width: 100%;
+				background-color: #eeeeee;
+				height: 100px;
+				float: left;
+				position: relative;
+			}
+			.top img{
+				width: 90px;
+				height: 90px;
+				float: left;
+				position: absolute;
+				top: 5px;
+				left: 15px;
+				border-radius: 50%;
+			}
+			h1{
+				text-align: center;
+				font-family: cursive;
+			}
+			.menu{
+				width: 100%;
+				background-color: #336699;
+				height: 50px;
+				float: left;
+				
+			}
+			.menu li{
+				list-style: none;
+				display: inline-block;
+				margin-right: 20px;
+			}
+			.menu a{
+				text-decoration: none;
+				font-weight: bold;
+				color: white;
+			}
+			.menu a:hover{
+				color: orange;
+				background-color: white;
+			}
+
+			.container{
+				width: 100%;
+				display: flex;
+				padding: 30px;
+			}
+			.left{
+				width: 20%;
+				line-height: 45px;
+			}
+			.center{
+				width: 45%;
+				
+			}
+			.center input[type="text"],
+			.center input[type="tel"],
+			.center select,
+			.center textarea{
+				margin-bottom: 12px;
+				padding: 10px;
+				border-radius: 12px;
+				width: 100%;
+				border: 1px solid #ccc;
+			}
+			.center textarea{
+				height: 120px;
+			}
+			.center input[type="submit"]{
+				background-color: green;
+				color: white;
+				padding: 5px;
+				border-radius: 12px;
+			}
+			.center input[type="submit"]:hover{
+				background-color: red;
+				color: yellow;
+			}
+			.center input[type="reset"]:hover{
+				background-color: red;
+				color: yellow;
+			}
+			.center input[type="reset"]{
+				background-color: blue;
+				color: white;
+				padding: 5px;
+				border-radius: 12px;
+			}
+			.right{
+				width: 35%;
+				line-height: 20px;
+				padding-left: 60px;
+				border-left: 1px solid #eee;
+			}
+			.right ul{
+				list-style: none;
+			}
+			.right li{
+				margin-bottom: 10px;	
+			}
+			.right a{
+				text-decoration: none;
+				color: black;
+			}
+			.right a:hover{
+    			color: orange;
+    			background-color: white;
+			}
+			.bottom{
+				width: 100%;
+				height: 80px;
+				float: left;
+				text-align: center;
+				background: #eeeeee;
+				padding-top: 25px;
+				color: blue;
+
+			}
+		</style>
+	</head>
+	<body>
+		<div class="top">
+			<img src="https://i.postimg.cc/F1Xr2HJF/biv2.png">
+			<h1> TIN TỨC 24H</h1>
+		</div>
+		<div class="menu">
+			<ul>
+				<li><a href="#">Chính trị</a></li>
+					<li><a href="#">Xã hội</a></li>
+						<li><a href="#">Sức khỏe</a></li>
+							<li><a href="#">Giáo dục</a></li>
+								<li><a href="#">Thể thao</a></li>
+									<li><a href="#">Liên hệ</a></li>
+			</ul>
+		</div>
+		<div class="container">
+			<div class="left">
+				<label for="hoten">Họ tên:</label><br>
+				<label for="diachi">Địa chỉ:</label><br>
+				<label for="sodienthoai">Số điện thoại:</label><br>
+				<label for="gioitinh">Giới tính:</label><br>
+				<label for="namsinh">Năm sinh:</label><br>
+				<label>Nội dung liên hệ:</label>
+			</div>
+			<div class="center">
+				<form>
+					<input type="text" name="hoten" id="hoten" required placeholder="Họ tên"><br>
+					<input type="text" name="diachi" id="diachi" required placeholder="Địa chỉ"><br>
+					<input type="tel" name="sodienthoai" id="sodienthoai" required placeholder="Số điện thoại"><br>
+					<label><input type="radio" name="gioitinh" value="nam">Nam</label>
+					<label><input type="radio" name="gioitinh" value="nu">Nữ</label><br><br>
+					<select name="namsinh" id="namsinh">
+						<option value="select">-- Chọn năm sinh --</option>
+						<option value="2006">2006</option>
+						<option value="2005">2005</option>
+						<option value="2004">2004</option>
+					</select><br>
+					<textarea rows="5" cols="40"></textarea><br>
+					<input type="submit" value="Gửi thông tin góp ý">
+					<input type="reset" value="Nhập lại">
+				</form>
+			</div>
+			<div class="right">
+				<ul>
+					<li><a href="#">Tin tức thị trường</a></li><br>
+						<li><a href="#">Tin tức trong ngày</a></li><br>
+							<li><a href="#">Thông tin chứng khoán</a></li><br>
+								<li><a href="#">Sức khỏe đời sống</a></li><br>
+									<li><a href="#">Công nghệ thông tin</a></li><br>
+				</ul>
+			</div> 
+		</div>
+		<div class="bottom">
+			Cơ quan chủ quản: Công ty Cổ phần quảng cáo trực tuyến 24H<br>
+			<b>@24h.com</b>
+		</div>
+	
+	</body>
+	</html>
